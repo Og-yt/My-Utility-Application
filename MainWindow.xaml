@@ -39,8 +39,7 @@
                     Cursor="Hand"
                     ToolTip="Dashboard">
                     <StackPanel Orientation="Vertical" HorizontalAlignment="Center">
-                        <TextBlock Text="📊" FontSize="20" HorizontalAlignment="Center"/>
-                        <TextBlock Text="Monitor" FontSize="9"/>
+                        <TextBlock Text="Monitor" FontSize="12"/>
                     </StackPanel>
                 </Button>
 
@@ -57,8 +56,7 @@
                     Cursor="Hand"
                     ToolTip="Settings">
                     <StackPanel Orientation="Vertical" HorizontalAlignment="Center">
-                        <TextBlock Text="⚙️" FontSize="20" HorizontalAlignment="Center"/>
-                        <TextBlock Text="Settings" FontSize="9"/>
+                        <TextBlock Text="Settings" FontSize="12"/>
                     </StackPanel>
                 </Button>
 
@@ -75,8 +73,7 @@
                     Cursor="Hand"
                     ToolTip="Processes">
                     <StackPanel Orientation="Vertical" HorizontalAlignment="Center">
-                        <TextBlock Text="⚡" FontSize="20" HorizontalAlignment="Center"/>
-                        <TextBlock Text="Processes" FontSize="8"/>
+                        <TextBlock Text="Processes" FontSize="12"/>
                     </StackPanel>
                 </Button>
 
@@ -96,8 +93,7 @@
                     ToolTip="Exit"
                     Click="OnExitClicked">
                     <StackPanel Orientation="Vertical" HorizontalAlignment="Center">
-                        <TextBlock Text="❌" FontSize="20" HorizontalAlignment="Center"/>
-                        <TextBlock Text="Exit" FontSize="9"/>
+                        <TextBlock Text="Exit" FontSize="12"/>
                     </StackPanel>
                 </Button>
 
@@ -121,7 +117,7 @@
                     <!-- CPU Usage Card -->
                     <Border
                         Margin="0,0,0,20"
-                        Background="#404040"
+                        Background="#202020"
                         CornerRadius="10"
                         Padding="20"
                         MinHeight="120">
@@ -156,7 +152,7 @@
                     <!-- Memory Usage Card -->
                     <Border
                         Margin="0,0,0,20"
-                        Background="#505050"
+                        Background="#202020"
                         CornerRadius="10"
                         Padding="20"
                         MinHeight="120">
@@ -191,7 +187,7 @@
                     <!-- Disk Usage Card -->
                     <Border
                         Margin="0,0,0,20"
-                        Background="#606060"
+                        Background="#202020"
                         CornerRadius="10"
                         Padding="20"
                         MinHeight="120">
