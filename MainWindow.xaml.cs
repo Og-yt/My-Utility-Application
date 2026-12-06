@@ -9,6 +9,7 @@ namespace MyApplication
     {
         private readonly CPUMonitor cpuMonitor;
         private readonly MemoryMonitor memoryMonitor;
+        private readonly DiskMonitor diskMonitor;
 
         public MainWindow()
         {
@@ -33,6 +34,16 @@ namespace MyApplication
             {
                 memoryMonitor.Stop();
             };
+
+            // Disk
+            diskMonitor = new DiskMonitor();
+            diskMonitor.OnDiskupdated(UpdateDisk);
+            diskMonitor.Start();
+
+            Closed += (sender, e) =>
+            {
+                diskMonitor.Stop();
+            };
         }
 
         private void UpdateCPU(float usage)
@@ -45,6 +56,12 @@ namespace MyApplication
         {
             MemoryText.Text = $"{usage:F2}%";
             MemoryBar.Value = usage;
+        }
+
+        private void UpdateDisk(float usage)
+        {
+            DiskText.Text = $"{usage:F2}%";
+            DiskBar.Value = usage;
         }
     }
 }
