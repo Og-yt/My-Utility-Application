@@ -37,7 +37,7 @@ namespace MyApplication
 
             // Disk
             diskMonitor = new DiskMonitor();
-            diskMonitor.OnDiskupdated(UpdateDisk);
+            diskMonitor.OnDiskUpdated(UpdateDisk);
             diskMonitor.Start();
 
             Closed += (sender, e) =>

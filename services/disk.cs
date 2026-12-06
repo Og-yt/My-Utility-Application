@@ -34,7 +34,7 @@ namespace MyApplication.Services
             disk.Dispose();
         }
 
-        public void OnDiskupdated(Action<float> callback)
+        public void OnDiskUpdated(Action<float> callback)
         {
             onDiskUpdated = callback;
         }
