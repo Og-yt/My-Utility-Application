@@ -63,5 +63,13 @@ namespace MyApplication
             DiskText.Text = $"{usage:F2}%";
             DiskBar.Value = usage;
         }
+
+        private void OnExitClicked(object sender, RoutedEventArgs e)
+        {
+            cpuMonitor.Stop();
+            memoryMonitor.Stop();
+            diskMonitor.Stop();
+            Close();
+        }
     }
 }
